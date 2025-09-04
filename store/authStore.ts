@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import { AuthState, LoginRequest } from '@/types/auth';
-import { loginAction, logoutAction, checkAuthAction } from '@/lib/action';
+import { loginAction, logoutAction, checkAuthAction } from '@/lib/auth/action';
 
 interface AuthStore extends AuthState {
     login: (credentials: LoginRequest) => Promise<void>;

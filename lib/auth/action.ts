@@ -1,7 +1,7 @@
 'use server';
 
 import { redirect } from 'next/navigation';
-import { getUserInfo, loginUser } from './api';
+import { getUserInfo, loginUser } from '../api/api';
 import { setAuthCookie, clearAuthCookie, getAuthToken } from './auth';
 
 export async function loginAction(credentials: { email: string; password: string }) {
